@@ -24,3 +24,5 @@ Can check the appointment and add fees and discharge and can generate the invoic
 * Check their invoice after discharge or treatment.
 
 
+
+
